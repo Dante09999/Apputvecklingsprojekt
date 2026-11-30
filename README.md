@@ -1,3 +1,4 @@
+[Res-norm – pitch.pptx](https://github.com/user-attachments/files/35609749/Res-norm.pitch.pptx)
 # Apputvecklingsprojekt
 
 
